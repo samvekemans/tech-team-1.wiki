@@ -4,7 +4,7 @@
 
 ## Concept
 
--   [💡 Ideeën & Concept](hhttps://github.com/samvekemans/tech-team-1/wiki)
+-   [💡 Ideeën & Concept](https://github.com/samvekemans/tech-team-1/wiki)
 -   [📐 Design & Styling](https://github.com/samvekemans/tech-team-1/wiki)
 
 ## MVC model
