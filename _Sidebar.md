@@ -15,7 +15,15 @@
 ## Topics Back-end
 
 -   [📧 NodeMailer - Stefan](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
+-   [Error handeling - Isabel](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
+-   [Mongoose - Chunyin](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
+-   [Compress - Thimo](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
+-   [Travis CI - Sam](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
 
 ## Buildingtools & Performance
 
--   [🥤 Gulp - Stefan](https://github.com/samvekemans/tech-team-1/wiki/gulp)
+-   [🥤 Gulp;JS%css- Stefan](https://github.com/samvekemans/tech-team-1/wiki/gulp)
+-   [Font optimization - Sam](https://github.com/samvekemans/tech-team-1/wiki/gulp)
+-   [... Chunyin](https://github.com/samvekemans/tech-team-1/wiki/gulp)
+-   [Gulp; image - Thimo](https://github.com/samvekemans/tech-team-1/wiki/gulp)
+-   [Lazy loading -Isabel](https://github.com/samvekemans/tech-team-1/wiki/gulp)
