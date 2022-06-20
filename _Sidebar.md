@@ -15,7 +15,7 @@
 ## Topics Back-end
 
 -   [📧 NodeMailer - Stefan](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
--   [Error handeling - Isabel](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
+-   [Error handeling - Isabel](https://github.com/samvekemans/tech-team-1/wiki/error_handeling)
 -   [Mongoose - Chunyin](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
 -   [Compress - Thimo](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
 -   [Travis CI - Sam](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
