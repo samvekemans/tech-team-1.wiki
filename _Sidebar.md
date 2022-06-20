@@ -15,15 +15,15 @@
 ## Topics Back-end
 
 -   [📧 NodeMailer - Stefan](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
--   [Error handeling - Isabel](https://github.com/samvekemans/tech-team-1/wiki/error_handeling)
--   [Mongoose - Chunyin](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
--   [Compress - Thimo](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
--   [Travis CI - Sam](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
+-   [Error handeling - Isabel](https://github.com/samvekemans/tech-team-1/wiki/Error)
+-   [Mongoose - Chunyin](https://github.com/samvekemans/tech-team-1/wiki/Mongoose)
+-   [Compress - Thimo](https://github.com/samvekemans/tech-team-1/wiki/Compress)
+-   [Travis CI - Sam](https://github.com/samvekemans/tech-team-1/wiki/TravisCI)
 
 ## Buildingtools & Performance
 
 -   [🥤 Gulp;JS%css- Stefan](https://github.com/samvekemans/tech-team-1/wiki/gulp)
--   [Font optimization - Sam](https://github.com/samvekemans/tech-team-1/wiki/gulp)
--   [... Chunyin](https://github.com/samvekemans/tech-team-1/wiki/gulp)
--   [Gulp; image - Thimo](https://github.com/samvekemans/tech-team-1/wiki/gulp)
--   [Lazy loading -Isabel](https://github.com/samvekemans/tech-team-1/wiki/gulp)
+-   [Font optimization - Sam](https://github.com/samvekemans/tech-team-1/wiki/Font)
+-   [... Chunyin]
+-   [Gulp; image - Thimo](https://github.com/samvekemans/tech-team-1/wiki/Image)
+-   [Lazy loading -Isabel](https://github.com/samvekemans/tech-team-1/wiki/Loading)
