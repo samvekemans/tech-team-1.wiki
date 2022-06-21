@@ -26,4 +26,4 @@
 -   [Font optimization - Sam](https://github.com/samvekemans/tech-team-1/wiki/Font)
 -   [... Chunyin]
 -   [Gulp; image - Thimo](https://github.com/samvekemans/tech-team-1/wiki/Image)
--   [Lazy loading -Isabel](https://github.com/samvekemans/tech-team-1/wiki/Loading)
+-   [⏳ Lazy loading -Isabel](https://github.com/samvekemans/tech-team-1/wiki/Loading)
