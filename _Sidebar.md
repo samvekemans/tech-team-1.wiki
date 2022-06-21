@@ -1,11 +1,11 @@
 # Home
 
--   [🏠 Home](https://github.com/stefanradouane/bloktech-individueel/wiki/)
+-   [🏠 Home](https://github.com/samvekemans/tech-team-1/wiki/)
 
 ## Concept
 
--   [💡 Ideeën & Concept](https://github.com/stefanradouane/bloktech-individueel/wiki/)
--   [📐 Design & Styling](https://github.com/stefanradouane/bloktech-individueel/wiki/design)
+-   [💡 Ideeën & Concept](https://github.com/samvekemans/tech-team-1/wiki/concept)
+-   [📐 Design & Styling](https://github.com/samvekemans/tech-team-1/wiki/design)
 
 ## MVC model
 
