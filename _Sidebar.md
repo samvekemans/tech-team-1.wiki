@@ -5,7 +5,7 @@
 ## Concept
 
 -   [💡 Ideeën & Concept](https://github.com/stefanradouane/bloktech-individueel/Concept)
--   [📐 Design & Styling](https://github.com/stefanradouane/bloktech-individueel/Design)
+-   [📐 Design & Styling](https://github.com/stefanradouane/bloktech-individueel/design/)
 
 ## MVC model
 
