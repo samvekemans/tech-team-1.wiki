@@ -7,7 +7,7 @@ Zoals ook op de afbeelding te zien is worden bestanden naar de web server gestuu
 
 
 ## Keuze van het topic voor back-end
-Voor het back-end topic heb ik gekozen om compression toe te passen in het project. Ik heb dit onderwerp gekozen uit de lijst met topics die is aangereikt vanuit de project-tech Github pagina. Het leek mij een leuk onderwerp omdat het best handig is om je bestanden die je naar de server stuurt en weer ophaalt te compressen zodat de pagina's sneller worden geladen en de ervaring voor de gebruiker ook fijner is.
+Voor het back-end topic heb ik gekozen om compression toe te passen in het project. Ik heb dit onderwerp gekozen uit de lijst met topics die is aangereikt vanuit de project-tech Github pagina. Het leek mij een leuk onderwerp omdat het best handig is om je bestanden die je naar de server en de browser stuurt te compressen zodat de pagina's sneller worden geladen en de ervaring voor de gebruiker ook fijner is.
 
 ## Gebruik van het compress topic in het project
 
