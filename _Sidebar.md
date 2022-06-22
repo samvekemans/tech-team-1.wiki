@@ -9,7 +9,7 @@
 
 ## MVC model
 
--   [MVC model - Stefan](https://github.com/samvekemans/tech-team-1/wiki/toepassingmvc)
+-   [MVC model - Stefan](https://github.com/samvekemans/tech-team-1/wiki/watismvc)
 
 ## Feature
 
