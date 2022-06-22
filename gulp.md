@@ -1,4 +1,4 @@
-# Gulp - Sass & Javascript // Stefan
+# 🥤 Gulp; Sass & Javascript - Stefan
 
 ## Wat is Gulp
 

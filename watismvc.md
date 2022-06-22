@@ -1,4 +1,4 @@
-# MVC model // Stefan
+# MVC model - Stefan
 
 ## Wat is het MVC model
 
