@@ -57,5 +57,7 @@ module.exports = { startCompress };
 https://blog.hubspot.com/website/gzip-compression#:~:text=GZIP%20is%20a%20compression%20technology,gz).
 
 ### Bronnen gebruikt bij het werken met compress
+* https://www.npmjs.com/package/compression
+* https://www.youtube.com/watch?v=jZ6x5Ab7Bgc
 
 
