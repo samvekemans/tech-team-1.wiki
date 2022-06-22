@@ -1,4 +1,4 @@
-# NodeMailer // Stefan
+# 📧 NodeMailer - Stefan
 
 ## Wat is NodeMailer
 

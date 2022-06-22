@@ -1,4 +1,4 @@
-# Passport.js // Stefan
+# Inloggen met passport.js - Stefan
 
 ## Wat is Passport.js
 
