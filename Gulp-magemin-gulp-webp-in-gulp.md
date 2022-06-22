@@ -104,3 +104,9 @@ function gulped() {
   }
   gulped()
 ```
+
+## Bronnen
+* https://www.youtube.com/watch?v=ubHwScDfRQA
+* https://github.com/sindresorhus/gulp-imagemin
+* https://github.com/sindresorhus/gulp-webp
+* https://www.youtube.com/watch?v=TrROYvPomE0
