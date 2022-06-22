@@ -1,10 +1,10 @@
 # 🥤 Gulp; Sass & Javascript - Stefan
 
+![gulp](https://user-images.githubusercontent.com/94455025/175179634-03faa1db-ed65-40d9-950f-65680b518038.png)
+
 ## Wat is Gulp
 
 Gulp is een toolkit om dingen te automatischeren & voor het enhancen van de workflow. Met gulp werk je via een zogehete 'pipeline'. Ik heb de gewerkt in het 'gulpfile.js' aan de 'pipeline' voor Sass, de 'pipeline' voor javascript & de 'pipeline' voor de watch functie. Deze functie houdt veranderingen in mappen bij en bij een verandering voert hij de gulp functie uit van de desbetreffende src.
-
-<!-- [[/images/gulp.png|gulp]] -->
 
 ## Config Gulp
 
