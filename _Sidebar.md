@@ -15,7 +15,7 @@
 ## Topics Back-end
 
 -   [📧 NodeMailer - Stefan](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
--   [📃 API OAUTH - Isabel](https://github.com/samvekemans/tech-team-1/wiki/Error)
+-   [⚠️ Error handeling - Isabel](https://github.com/samvekemans/tech-team-1/wiki/Error)
 -   [Mongoose - Chunyin](https://github.com/samvekemans/tech-team-1/wiki/Mongoose)
 -   [Compress - Thimo](https://github.com/samvekemans/tech-team-1/wiki/Compress)
 -   [Travis CI - Sam](https://github.com/samvekemans/tech-team-1/wiki/TravisCI)
