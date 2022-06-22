@@ -1,6 +1,10 @@
 # Compress
 ## Wat is compression?
-Bij compression worden assets gecompressed die worden gestuurd naar de cliënt. Hierbij wordt de grootte van de response body flink worden verkleind waardoor de snelheid van de applicatie verbeterd. 
+Bij compression worden assets gecompressed die worden gestuurd naar de cliënt. Hierbij wordt de grootte van de response body flink worden verkleind waardoor de snelheid van de applicatie verbeterd. De compression wordt gedaan met gzip wat de huidige standaard methode is voor het web. In onderstaande afbeelding is te zien hoe een website werkt van de server-side naar de cliënt-side en weer terug.
+![voorbeeld compression](https://user-images.githubusercontent.com/94388546/175043463-0ebe026b-7c23-4c78-b1d4-cac200810bc8.png)
+
+Zoals ook op de afbeelding te zien is worden bestanden naar de web server gestuurd om vervolgens te worden getoond in de browser aan de gebruiker. Deze bestanden kunnen qua grootte erg oplopen, zeker als het een grote website is van bijvoorbeeld Amazon, Bol.com en dergelijken. Dit betekent dat hoe groter het formaat van de bestanden is, hoe langer het duurt voordat de website volledig is geladen. Door middel van compression worden de bestanden gecompressed, met gzip kan deze data worden verkleind tot ongeveer 70%. Dit maakt compression een goede toevoeging wanneer je je website beter wilt laten laden in de browser.
+
 
 ## Keuze van het topic voor back-end
 Voor het back-end topic heb ik gekozen om compression toe te passen in het project. Ik heb dit onderwerp gekozen uit de lijst met topics die is aangereikt vanuit de project-tech Github pagina. Het leek mij een leuk onderwerp omdat het best handig is om je bestanden die je naar de server stuurt en weer ophaalt te compressen zodat de pagina's sneller worden geladen en de ervaring voor de gebruiker ook fijner is.
@@ -46,4 +50,7 @@ function startCompress() {
 
 module.exports = { startCompress };
 ```
+### Bronnen
+Plaatje, voorbeeld.compression:
+https://blog.hubspot.com/website/gzip-compression#:~:text=GZIP%20is%20a%20compression%20technology,gz).
 
