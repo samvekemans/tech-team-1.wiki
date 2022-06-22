@@ -68,7 +68,7 @@ exports.default = () => {
 gulp-webp is ook een package die te vinden is op de volgende Github pagina: https://github.com/sindresorhus/gulp-webp. Om de package om de juiste plek te installeren moet er in de terminal worden genavigeerd naar de rootfolder van het project, dit ziet er ongeveer zo uit: <code>C:\Users\username\bestanden\rootfolder></code>. Vervolgens kan in de terminal met de volgende command: <code>npm install --save-dev gulp-webp</code> de package worden gedownload. De package wordt opgeslagen onder de dev-dependencies in de package.json file.
 
 ### Implementeren van gulp webp
-Voor het implementeren van gulp-webp wordt er in hetzelfde gulpfile.js bestand gewerkt waar ook gulp-imagemin in is toegevoegd. Voor gulp-webp wordt een nieuwe variable toegevoegd om gulp-webp te importeren in het bestand.
+Voor het implementeren van gulp-webp wordt er in hetzelfde gulpfile.js bestand gewerkt waar ook gulp-imagemin in is toegevoegd. Voor gulp-webp wordt een nieuwe variabele toegevoegd om gulp-webp te importeren in het bestand.
 ```javascript
 const webp = require('gulp-webp');
 ```
@@ -86,7 +86,7 @@ De bovenstaande code die wordt gebruikt met gulp-imagemin en gulp-webp werken go
 In de gulpfile.js van de main branch wordt gulp ook gebruikt voor de CSS, sas, uglify en dergelijken. Hierbij worden <code>functions</code> gebruikt. Dit is te zien in de gulpfile.js in de main branch: [gulpfile.js main branch](https://github.com/samvekemans/tech-team-1/blob/main/gulpfile.js).
 Hierbij worden de functions geëxporteerd met <code>exports.default</code> en <code>exports.watch</code>.
 
-Gulp-imagemin bleek niet goed te werken in een function waarbij er telkens een error tevoorschijn komt: 'TypeError: gifsicle is not a function' als voorbeeld. Omdat <code>exports.default</code> in combinatie met <code>parallel</code> en <code>series</code> wordt gebruikt voor het exporten van de andere functies in gulpfile.js en niet werkt voor de <code>imagemin</code>, is dit eruit gehaald. Het was daarbij ook niet duidelijk of dit een impact had op de images.
+De functies waar gulp-imagemin in werden gebruikt kregen telkens een interne error waardoor het erg lastig werd om dit nog goed toe te passen in de gulpfile.js. De error die telkens opnieuw naar boven kwam: 'TypeError, is not a function'.
 
 Verder is er met gulp-webp een functie toegevoegd waarmee de images die door de gebruiker worden geupload voor de profielfoto direct worden omgezet in een .webp format. 
 ```javascript
