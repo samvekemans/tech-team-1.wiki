@@ -1,6 +1,8 @@
 # 🥤 Gulp; Sass & Javascript - Stefan
 
-![gulp](https://user-images.githubusercontent.com/94455025/175179634-03faa1db-ed65-40d9-950f-65680b518038.png)
+<p align="center">
+  <img width="70%" src="https://user-images.githubusercontent.com/94455025/175179634-03faa1db-ed65-40d9-950f-65680b518038.png" />
+</p><br>
 
 ## Wat is Gulp
 
