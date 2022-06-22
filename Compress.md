@@ -50,7 +50,12 @@ function startCompress() {
 
 module.exports = { startCompress };
 ```
-### Bronnen
-Plaatje, voorbeeld.compression:
+## Bronnen
+
+### Bronnen van de plaatjes in deze wiki pagina
+* Plaatje, voorbeeld.compression:
 https://blog.hubspot.com/website/gzip-compression#:~:text=GZIP%20is%20a%20compression%20technology,gz).
+
+### Bronnen gebruikt bij het werken met compress
+
 
