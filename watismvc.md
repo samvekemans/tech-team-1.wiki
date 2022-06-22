@@ -2,7 +2,7 @@
 
 ## Wat is het MVC model
 <p align="center">
-  <img width="10%" src="https://user-images.githubusercontent.com/94455025/175179908-56be62bd-6335-43b5-b209-c57c69117629.png" />
+  <img width="40%" src="https://user-images.githubusercontent.com/94455025/175179908-56be62bd-6335-43b5-b209-c57c69117629.png" />
 </p><br>
 
 MVC (Model-View-Controller) is een patroon dat je kan gebruiken om het server.js bestand op een gestructureerd manier leesbaar te maken. Ik heb voor ons groepje dit bestand gestructureerd.
