@@ -22,8 +22,8 @@
 
 ## Buildingtools & Performance
 
--   [🥤 Gulp; JS & css- Stefan](https://github.com/samvekemans/tech-team-1/wiki/gulp)
+-   [🥤 Gulp; JS & css - Stefan](https://github.com/samvekemans/tech-team-1/wiki/gulp)
 -   [✨ Font optimization - Sam](https://github.com/samvekemans/tech-team-1/wiki/Font)
--   [... Chunyin]
+-   [ Browsersync - Chunyin](https://github.com/samvekemans/tech-team-1/wiki/browsersync)
 -   [🖼️ Gulp; image - Thimo](https://github.com/samvekemans/tech-team-1/wiki/Image)
 -   [⏳ Lazy loading -Isabel](https://github.com/samvekemans/tech-team-1/wiki/Loading)
