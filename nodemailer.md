@@ -70,7 +70,44 @@ transporter.sendMail(mailOptions, (error, info) => {
 });
 ```
 
-> De email is om de gebruiker te verifieren. Dit leg ik verder uit bij [passport.js]()
+### Verifieren
+
+De link in de email stuurt je uiteindelijk door naar een pagina om je account te verifieren. De code uit de userController van de verificatie pagina bestaat uit een functie met een paar error handelers erin. Deze handelers zorgen ervoor dat de pagina, maar 1 keer bezocht kan worden en daarna niet meer. De code van deze controller ziet er als volgt uit:
+
+```javascript
+const User = require("../models/user");
+
+const activateAcc = async (req, res) => {
+	const { token } = req.params;
+	const id = atob(token);
+
+	User.findById(id).exec(async (err, user) => {
+		if (user) {
+			if (user.verified == "notVerified") {
+				try {
+					const change = {
+						verified: "verified",
+					};
+					const newUser = await User.findByIdAndUpdate(id, change);
+					res.render("pages/verify", {
+						newUser,
+					});
+				} catch (err) {
+					res.redirect("/");
+				}
+			} else if (user.verified == "verified") {
+				res.redirect("/");
+			}
+		} else {
+			res.redirect("/");
+		}
+	});
+};
+
+module.exports = activateAcc;
+```
+
+Deze functie kijkt naar de token uit de url. Met de atob functie wordt van de encrypte sting weer een normale user id gemaakt. Deze id wordt dan gebruikt om te kijken of de gebruiker als is geverifieerd. Als dit het geval is dan wordt je geredirect naar "/". Mocht er helemaal geen bekend user id uit de url komen dan wordt je ook geredirect naar "/". Mocht de gebruiker nog niet zijn geverifieerd dan wordt de property in de database van "verified" veranderd van "notVerified" naar "verified".
 
 ---
 
