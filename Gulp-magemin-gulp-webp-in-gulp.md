@@ -82,4 +82,31 @@ exports.default = () => {
 };
 ```
 
-De bovenstaande code die wordt gebruikt met gulp-imagemin en gulp-webp werken goed en worden ook door de <code>exports.default</code>
+De bovenstaande code die wordt gebruikt met gulp-imagemin en gulp-webp werken goed en worden ook door de <code>exports.default</code> goed geëxporteerd. 
+In de gulpfile.js van de main branch wordt gulp ook gebruikt voor de CSS, sas, uglify en dergelijken. Hierbij worden <code>functions</code> gebruikt. Dit is te zien in de gulpfile.js in de main branch: [gulpfile.js main branch](https://github.com/samvekemans/tech-team-1/blob/main/gulpfile.js).
+Hierbij worden de functions geëxporteerd met <code>exports.default</code> en <code>exports.watch</code>.
+
+Gulp-imagemin bleek niet goed te werken in een function waarbij er telkens een error tevoorschijn komt: 'TypeError: gifsicle is not a function' als voorbeeld. Omdat <code>exports.default</code> in combinatie met <code>parallel</code> en <code>series</code> wordt gebruikt voor het exporten van de andere functies in gulpfile.js en niet werkt voor de <code>imagemin</code>, is dit eruit gehaald. Het was daarbij ook niet duidelijk of dit een impact had op de images.
+
+Verder is er met gulp-webp een functie toegevoegd waarmee de images die door de gebruiker worden geupload voor de profielfoto direct worden omgezet in een .webp format. 
+```javascript
+function uploadWebp() {
+	return src(paths.uploads.src).pipe(webp()).pipe(dest(paths.uploads.webp));
+}
+```
+
+Daarbij worden foto's direct gegulped wanneer iemand zich registreerd in de applicatie, dit wordt gedaan met de functie <code>gulped</code> in het [UserRegisterPost.js](https://github.com/samvekemans/tech-team-1/blob/main/controllers/userRegisterPost.js) bestand op regel 19-24. De functie is tevens te zien in onderstaande code.
+```javascript
+function gulped() {
+    return src(paths.uploads.src)
+      .pipe(webp())
+      .pipe(dest(paths.uploads.webp));
+  }
+  gulped()
+```
+
+## Bronnen
+* https://www.youtube.com/watch?v=ubHwScDfRQA
+* https://github.com/sindresorhus/gulp-imagemin
+* https://github.com/sindresorhus/gulp-webp
+* https://www.youtube.com/watch?v=TrROYvPomE0
