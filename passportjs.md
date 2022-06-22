@@ -79,7 +79,21 @@ const login = passport.authenticate("local", {
 });
 ```
 
-Naast het starten van de authenticate functie geeft het ook aan naar welke redirect er moet worden gegaan als er ingelogt is of juist niet. Daarnaast wordt er ook een sessie aangemaakt als er is ingelogd en worden de messages uit de initialize getoont door de failureFalsh.
+Naast het starten van de authenticate functie geeft het ook aan naar welke redirect er moet worden gegaan als er ingelogt is of juist niet. Daarnaast wordt er ook een sessie aangemaakt als er is ingelogd en worden de messages uit de initialize getoont door de failureFalsh. De server.js heeft ook een aantal regels in de middleware staan om passport te laten werken. Deze regels zijn van boven naar beneden: Het gebruiken van flash, zodat de errormessage zichtbaar is. Het maken van de properties van de sessie. Het initializen van passport. En tot slot het gebruiken van de sessie. Deze code ziet er als volgt uit:
+
+```javascript
+app.use(flash());
+app.use(
+	session({
+		secret: "secret",
+		saveUninitialized: false,
+		resave: false,
+	})
+);
+
+app.use(passport.initialize());
+app.use(passport.session());
+```
 
 ### checkAuthenticated & checkNotAuthenticated
 
@@ -103,6 +117,39 @@ function checkNotAuthenticated(req, res, next) {
 ```
 
 > Al deze functies worden vervolgens naar de router geexporteerd. Daar worden de functies op de juiste plaats gebruikt.
+
+### Uitloggen
+
+Tot slot is de laatste functie die te maken heeft met passport het uitloggen. Om te kunnen uitloggen heb je de node_module 'method-override' nodig, omdat je niet een delete request kan doen vanuit een form. Een logout knop zal wel een delete request moeten hebben. De functie die ik heb geschreven om uit te loggen staat in userLogOut en ziet er als volgt uit:
+
+```javascript
+const logOut = (req, res, next) => {
+	req.logout((err) => {
+		if (err) {
+			return next(err);
+		}
+		res.redirect("/");
+	});
+};
+
+module.exports = logOut;
+```
+
+Om deze functie op de juiste manier aangesproken te krijgen moet je volgende regel in de middleware van server.js zetten
+
+```javascript
+app.use(methodOverride("_method"));
+```
+
+Tot slot moet je het formulier posten naar een andere route dan normaal, dit zier er namelijk als volgt uit:
+
+```javascript
+<form action="/logout?_method=DELETE" method="POST">
+	<button type="submit">Log out →</button>
+</form>
+```
+
+Omdat de action een method heeft van delete overschrijft dit de method="POST".
 
 ---
 
