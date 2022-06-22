@@ -3,11 +3,14 @@ Lazy loading is het inladen van alleen de foto's die op het scherm staan. De fot
 Door het later inladen van de foto's wordt de website sneller in gebruik. Dit verbeterd dus de prestatie van de website, doordat het sneller in zijn werking gaat.
 
 Lazy loadig kun je toepassen op drie manieren. 
-1.
-2. 
-3. 
+1. javascript events
 
-Ik heb gekozen voor de eerste manier, omdat de andere twee niet werken op alle browsers en je hiervoor dus een fallback moet maken. Dit is alleen, maar meer coda dat je pc moet doorlezen wat de prestatie van de site juist weer naar achteren brengt.
+2. de interaction observer API
+
+3. De tag loading 
+
+Ik heb gekozen voor de eerste manier, omdat de andere twee niet werken op alle browsers en je hiervoor een fallback moet maken, door de eerste manier weer te gebruiken. Dit is dus extra code wat de pc moet doornemen wat de prestatie van de site juist weer verminderd.
+
 
 Bronnen:
 - https://imagekit.io/blog/lazy-loading-images-complete-guide/#:~:text=Lazy%20Loading%20Images%20is%20a,of%20loading%20them%20up%20front.
