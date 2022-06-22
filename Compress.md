@@ -13,11 +13,11 @@ Daarna kan er in de terminal met de volgende command <code>npm install compressi
 ### Implementeren van de compression in het project
 Om apart te werken van de main branch van het project heb ik een 'compress' branch aangemaakt vanuit de main en deze lokaal gecloned zodat ik er in Visual Studio Code mee kan werken. 
 De code voor de compression zal in de server.js moeten worden geplaatst om correct te worden uitgevoerd. Dit kan ook in een apart bestand wat later in de server.js wordt geïmporteerd wat in dit geval is gedaan. Om ervoor te zorgen dat compression kan worden gebruikt, is het volgende nodig in het bestand: 
-```
+```javascript
 const compression = require('compression');
 ```
 Vervolgens is er een functie aangemaakt waarin de code voor het compressen van de responses in komt te staan. Normaal gesproken kan dit in een server.js zonder functie, maar omdat de code in het compression.js bestand komt te staan zal er een functie moeten worden geëxporteerd naar de server.js. De code die voor het compressen van de responses nodig is:
-```
+```javascript
 // aanroepen functie voor compression
 startCompress();
 
