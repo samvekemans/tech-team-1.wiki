@@ -24,6 +24,7 @@ const imagemin = import('gulp-imagemin');
 const { src, dest } = require('gulp');
 const {gifsicle, mozjpeg, optipng, svgo} = import('gulp-imagemin');
 ```
+
 Ook wordt er een variabele aangemaakt om de paden van de mappen waar de images zich in bevinden en naartoe moeten worden gestuurd vast te stellen.
 ```javascript
 const paths = {
@@ -34,6 +35,7 @@ const paths = {
     }
 }
 ```
+
 Vervolgens kan er de volgende code worden gebruikt om images uit een bron map met <code>.pipe</code> te minifyen. Hierbij zijn ook de plugins van gulp-imagemin toegevoegd in de functie.
 ```javascript
 exports.default = () => {
@@ -60,11 +62,24 @@ exports.default = () => {
 };
 ```
 
+## Gebruik van gulp-webp
 
-### Gebruik van gulp-webp
-gulp-webp is ook een package die te vinden is op de volgende Github pagina: https://github.com/sindresorhus/gulp-webp. 
+### Installeren van gulp-webp
+gulp-webp is ook een package die te vinden is op de volgende Github pagina: https://github.com/sindresorhus/gulp-webp. Om de package om de juiste plek te installeren moet er in de terminal worden genavigeerd naar de rootfolder van het project, dit ziet er ongeveer zo uit: <code>C:\Users\username\bestanden\rootfolder></code>. Vervolgens kan in de terminal met de volgende command: <code>npm install --save-dev gulp-webp</code> de package worden gedownload. De package wordt opgeslagen onder de dev-dependencies in de package.json file.
 
-De package die wordt gedownload wordt opgeslagen in de package.json file onder de dev-dependencies, dit betekent dat dit puur wordt gebruikt voor de developers en dat de gebruiker dit niet krijgt te zien. 
+### Implementeren van gulp webp
+Voor het implementeren van gulp-webp wordt er in hetzelfde gulpfile.js bestand gewerkt waar ook gulp-imagemin in is toegevoegd. Voor gulp-webp wordt een nieuwe variable toegevoegd om gulp-webp te importeren in het bestand.
+```javascript
+const webp = require('gulp-webp');
+```
 
+Hierna kan gulp-webp worden gebruikt om de geminifyde images om te zetten naar een .webp format. Dit kan worden gedaan met de volgende code waarmee de images door een nieuwe <code>.pipe</code> worden gehaald.
+```javascript
+exports.default = () => {
+    return src(paths.images.src)
+        .pipe(webp())
+        .pipe(dest(paths.images.webp)) 
+};
+```
 
-Om de package te downloaden wordt de terminal gebruikt waarbij er eerst moet worden genavigeerd naar de rootfolder van het project. In de terminal ziet dit er ongeveer zo uit: <code></code> 
+De bovenstaande code die wordt gebruikt met gulp-imagemin en gulp-webp werken goed en worden ook door de <code>exports.default</code>
