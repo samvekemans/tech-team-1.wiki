@@ -16,4 +16,30 @@ De code voor de compression zal in de server.js moeten worden geplaatst om corre
 ```
 const compression = require('compression');
 ```
+Vervolgens is er een functie aangemaakt waarin de code voor het compressen van de responses in komt te staan. Normaal gesproken kan dit in een server.js zonder functie, maar omdat de code in het compression.js bestand komt te staan zal er een functie moeten worden geëxporteerd naar de server.js. De code die voor het compressen van de responses nodig is:
+```
+// aanroepen functie voor compression
+startCompress();
+
+// compressie van alle responses
+function startCompress() {
+  app.use(compression({
+    // level van compressie vaststellen, 6 (of -1) is de default waarde (0 = geen compressie, 9 = max compressie), hoe hoger de level hoe langer de compressie kan duren.
+    level: 6,
+    // threshold vaststellen, waarde onder de aangeven bites worden niet gecompressed
+    // 10KB
+    threshold: 10 * 1000,
+    // filter
+    filter: (req, res) => {
+      if (req.headers['x-no-compression']) {
+        return false
+      }
+      // fallback naar de standaard filter
+      return compression.filter(req, res);
+    },
+  }));
+};
+
+module.exports = { startCompress };
+```
 
