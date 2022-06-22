@@ -37,3 +37,14 @@ Alleen heb ik helaas dit niet kunnen laten werken, omdat er een probleem is met 
 
 Dus als alternatieve manier is het mogelijk om dit te laten werken via 2 terminals. Waarbij eentje ```npm run dev```en de andere ```npm run sync``` is en dan wordt er automatische een ```localhost:3001``` aangemaakt die kijkt naar ```localhost:3000```. 3000 = server.js en 3001 = Browsersync die kijkt naar ```port: 3000```
 
+## Bronnen:
+
+[https://browsersync.io/docs/options](https://browsersync.io/docs/options)
+
+[https://youtu.be/m-OFftNHNyc](https://youtu.be/DZBGEVgL2eE)
+
+[https://stackoverflow.com/questions/64342041/browsersync-with-nodemon-and-express-server](https://stackoverflow.com/questions/64342041/browsersync-with-nodemon-and-express-server)
+
+[https://www.npmjs.com/package/npm-run-all](https://www.npmjs.com/package/npm-run-all)
+
+[https://youtu.be/q0E1hbcj-NI](https://youtu.be/q0E1hbcj-NI)
