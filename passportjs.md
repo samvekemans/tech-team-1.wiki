@@ -1,7 +1,7 @@
 # Inloggen met passport.js - Stefan
 
 <p align="center">
-  <img width="40%" src="https://user-images.githubusercontent.com/94455025/175180253-7307d6b1-0e2b-4dda-8566-058288271774.png" />
+  <img width="20%" src="https://user-images.githubusercontent.com/94455025/175180253-7307d6b1-0e2b-4dda-8566-058288271774.png" />
 </p><br>
 
 ## Wat is Passport.js
