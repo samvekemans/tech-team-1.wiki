@@ -13,7 +13,7 @@
 
 ## Feature
 
--   [Like Feature - Chunyin, Stefan](https://github.com/samvekemans/tech-team-1/wiki/likefeature)
+-   [❤️ Like Feature - Chunyin, Stefan](https://github.com/samvekemans/tech-team-1/wiki/likefeature)
 
 ## Topics Back-end
 
