@@ -272,3 +272,12 @@ router.get("/profiel", checkLogged, useController.user_profiel);
 
 module.exports = router;
 ```
+
+---
+
+## Bronnen
+
+*  [MVC model](https://developer.mozilla.org/en-US/docs/Glossary/MVC)
+*  [Video: MVC model](https://www.youtube.com/watch?v=DUg2SWWK18I)
+*  [Video: use MVC with node](https://www.youtube.com/watch?v=dEXQErxl2oI)
+
