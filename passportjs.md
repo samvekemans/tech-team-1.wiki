@@ -167,3 +167,4 @@ Omdat de action een method heeft van delete overschrijft dit de method="POST".
 -   [Method-override](https://www.npmjs.com/package/method-override)
 -   [Express-flash](https://www.npmjs.com/package/express-flash)
 -   [Express-session](https://www.npmjs.com/package/express-session)
+-   [Passport.js tutorial](https://www.youtube.com/watch?v=-RCnNyD0L-s)
