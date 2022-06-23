@@ -1,7 +1,7 @@
 # 📧 NodeMailer - Stefan
 
 <p align="center">
-  <img width="40%" src="https://user-images.githubusercontent.com/94455025/175180384-cd47af26-af9a-495a-8e2a-9600c43a9565.png" />
+  <img width="20%" src="https://user-images.githubusercontent.com/94455025/175180384-cd47af26-af9a-495a-8e2a-9600c43a9565.png" />
 </p><br>
 
 
