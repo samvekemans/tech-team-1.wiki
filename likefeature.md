@@ -97,6 +97,7 @@ const userPost = async (req, res) => {
 module.exports = userPost
 ```
 
+<img width="514" alt="Screenshot 2022-06-23 at 2 05 45 AM" src="https://user-images.githubusercontent.com/94470249/175180475-ac5bdec7-ba35-4b2f-8dcf-85ff41a34b68.png">
 
 De logica is als volgt: Er wordt een check gemaakt welke account is ingelogd op de website ofwel ```idLoggedUser```, daarna wordt er een check gemaakt welke ID er gekoppeld is aan de knop ```idLikedUser```. Met ```idLikedUser``` is er meteen koppeling gemaakt met de knop ```name: favorite``` met ```req.body.favorite```. De checks die beide zijn gemaakt wordt door ```arrayify``` allebei een array getransformeerd. Waarbij ik met de onderstaande code beide arrays tot 1 array combineer. 
 ```js
@@ -113,4 +114,70 @@ Dit hele stuk zorgt ervoor dat er data naar MongoDB gepushed wordt, de data is z
 
 <img width="317" alt="Screenshot 2022-06-23 at 2 02 25 AM" src="https://user-images.githubusercontent.com/94470249/175180395-6d58b1e9-0aa3-4440-a78d-d43ed0c2d964.png">
 
+## Lijst met likes 
+
+<img width="480" alt="Screenshot 2022-06-23 at 2 07 54 AM" src="https://user-images.githubusercontent.com/94470249/175180644-90634369-98e1-4d5c-b561-0f2c070ed552.png">
+
+```js
+const User = require("../models/user");
+
+const userLikes = async (req, res) => {
+    const activeAcc = await User.findById(req.user)
+    const likes = activeAcc.likes;
+    const gebruikers = []
+    let oldTradesTitle = "Mijn eigeschappen:";
+    const noUsers = "Er zijn geen gebruikers geliked."
+    // console.log(likes)
+    // console.log(loggedUser)
+    // console.log(loggedUser.likes)
+
+    if (likes.length == 0) {
+
+        likes.forEach(like => {
+            gebruikers.push(likedUsers(like))
+            // console.log(gebruikers)
+        })
+
+        async function likedUsers(id) {
+            const likedUser = await User.findById(id)
+            return likedUser
+        }
+
+        Promise.all(gebruikers).then((data) => {
+            const users = data;
+            res.render("pages/likes", {
+                users,
+                noUsers,
+                activeAcc,
+            });
+        })
+        // Callback functie
+        // Render "je hebt nog geen likes" op de pagina
+    } else {
+        // Mensen ophalen uit likes
+        likes.forEach(like => {
+            gebruikers.push(likedUsers(like))
+            // console.log(gebruikers)
+        })
+
+        async function likedUsers(id) {
+            const likedUser = await User.findById(id)
+            return likedUser
+        }
+
+        Promise.all(gebruikers).then((data) => {
+            const noUsers = ""
+            const users = data;
+            res.render("pages/likes", {
+                users,
+                oldTradesTitle,
+                noUsers,
+                activeAcc,
+            });
+        })
+        // Render mensen
+    }
+}
+module.exports = userLikes
+```
  
