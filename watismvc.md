@@ -1,4 +1,4 @@
-# MVC model - Stefan
+# 🪟 MVC model - Stefan
 
 <p align="center">
   <img width="40%" src="https://user-images.githubusercontent.com/94455025/175179908-56be62bd-6335-43b5-b209-c57c69117629.png" />
