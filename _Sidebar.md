@@ -25,4 +25,4 @@
 -   [✨ Font optimization - Sam](https://github.com/samvekemans/tech-team-1/wiki/Font)
 -   [ Browsersync - Chunyin](https://github.com/samvekemans/tech-team-1/wiki/browsersync)
 -   [🖼️ Gulp; image - Thimo](https://github.com/samvekemans/tech-team-1/wiki/Image)
--   [⏳ Lazy loading -Isabel](https://github.com/samvekemans/tech-team-1/wiki/Loading)
+-   [⏳ Lazy loading - Isabel](https://github.com/samvekemans/tech-team-1/wiki/Loading)
