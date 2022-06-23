@@ -24,5 +24,5 @@
 -   [🥤 Gulp; Sass & Javascript - Stefan](https://github.com/samvekemans/tech-team-1/wiki/gulp)
 -   [✨ Font optimization - Sam](https://github.com/samvekemans/tech-team-1/wiki/Font)
 -   [ Browsersync - Chunyin](https://github.com/samvekemans/tech-team-1/wiki/browsersync)
--   [🖼️ Gulp; image - Thimo](https://github.com/samvekemans/tech-team-1/wiki/Image)
+-   [Gulp; imagemin, webp - Thimo](https://github.com/samvekemans/tech-team-1/wiki/Gulp-magemin-gulp-webp-in-gulp)
 -   [⏳ Lazy loading - Isabel](https://github.com/samvekemans/tech-team-1/wiki/Loading)
