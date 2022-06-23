@@ -134,5 +134,14 @@ async function watchTask() {
 ## Bronnen
 
 -   [Gulp](https://gulpjs.com/)
--
--
+-   [Sass](https://sass-lang.com/)
+-   [Gulp-sass](https://www.npmjs.com/package/gulp-sass)
+-   [Gulp-autoprefixer](https://www.npmjs.com/package/gulp-autoprefixer)
+-   [Gulp-clean-css](https://www.npmjs.com/package/gulp-clean-css)
+-   [Gulp-concat](https://www.npmjs.com/package/gulp-concat)
+-   [Gulp-sourcemaps](https://www.npmjs.com/package/gulp-sourcemaps)
+-   [Gulp-uglify](https://www.npmjs.com/package/gulp-uglify)
+-   [Gulp-line-ending-corrector](https://www.npmjs.com/package/gulp-line-ending-corrector)
+
+-   [Video: gulpfile](https://www.youtube.com/watch?v=5Qm1awYyVtI)
+-   [Video: gulpfile](https://youtu.be/tTrPLQ6nOX8)
