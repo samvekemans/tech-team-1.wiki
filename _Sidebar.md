@@ -18,7 +18,7 @@
 ## Topics Back-end
 
 -   [📧 NodeMailer - Stefan](https://github.com/samvekemans/tech-team-1/wiki/nodemailer)
--   [Inloggen met passport.js - Stefan](https://github.com/samvekemans/tech-team-1/wiki/passportjs)
+-   [🛂 Inloggen met passport.js - Stefan](https://github.com/samvekemans/tech-team-1/wiki/passportjs)
 -   [⚠️ Error handeling - Isabel](https://github.com/samvekemans/tech-team-1/wiki/Error)
 -   [Mongoose - Chunyin](https://github.com/samvekemans/tech-team-1/wiki/Mongoose)
 -   [Compress - Thimo](https://github.com/samvekemans/tech-team-1/wiki/Compress)
