@@ -1,5 +1,8 @@
 # Inloggen met passport.js - Stefan
 
+
+![0d184ee3-fd8d-4b94-acf4-b4e686e57375](https://user-images.githubusercontent.com/94455025/175180253-7307d6b1-0e2b-4dda-8566-058288271774.png)
+
 ## Wat is Passport.js
 
 Passport.js is een authentication middleware voor Node.js. Ik heb passport.js gebruikt om te kunnen inloggen.
