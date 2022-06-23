@@ -1,3 +1,4 @@
+# Wiki Team 1
 Dit is de wiki van team 1 project Tech.
 
 Wij hebben de app CareForYou gemaakt!
