@@ -111,5 +111,6 @@ const change = {
 ```
 Dit hele stuk zorgt ervoor dat er data naar MongoDB gepushed wordt, de data is zo gemoduleerd dat als je op een "like" klikt dat er bij MongoDB een extra object bij array komt.
 
-![Uploading Screenshot 2022-06-23 at 2.02.25 AM.png…]()
+<img width="317" alt="Screenshot 2022-06-23 at 2 02 25 AM" src="https://user-images.githubusercontent.com/94470249/175180395-6d58b1e9-0aa3-4440-a78d-d43ed0c2d964.png">
+
  
