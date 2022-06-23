@@ -1,9 +1,8 @@
 # 📧 NodeMailer - Stefan
 
 <p align="center">
-  <img width="40%" src="https://user-images.githubusercontent.com/94455025/175180091-a4718d32-6deb-422c-ae0d-16672053b9fe.png" />
+  <img width="40%" src="https://user-images.githubusercontent.com/94455025/175180147-4f4d7363-9814-4149-9c57-f8f6637d399d.png" />
 </p><br>
-
 
 ## Wat is NodeMailer
 
