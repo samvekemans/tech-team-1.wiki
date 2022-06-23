@@ -1,5 +1,10 @@
 # 📧 NodeMailer - Stefan
 
+<p align="center">
+  <img width="40%" src="https://user-images.githubusercontent.com/94455025/175180091-a4718d32-6deb-422c-ae0d-16672053b9fe.png" />
+</p><br>
+
+
 ## Wat is NodeMailer
 
 Nodemailer is een module voor Node.js apps gemakkelijk emails te versturen. Ik heb deze module gebruikt met een eigen 'transporter', dit is de host en wat andere informatie over de email. Ik heb nodemailer gebruikt om de geregistreerde gebruiker te verifieren
