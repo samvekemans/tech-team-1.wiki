@@ -116,7 +116,8 @@ Dit hele stuk zorgt ervoor dat er data naar MongoDB gepushed wordt, de data is z
 
 ## Lijst met likes 
 
-<img width="480" alt="Screenshot 2022-06-23 at 2 07 54 AM" src="https://user-images.githubusercontent.com/94470249/175180644-90634369-98e1-4d5c-b561-0f2c070ed552.png">
+<img width="480" alt="Screenshot 2022-06-23 at 2 07 54 AM" src="https://user-images.githubusercontent.com/94470249/175180798-6de7984f-26d4-4f5a-8890-702c74fe77b7.png">
+
 
 ```js
 const User = require("../models/user");
