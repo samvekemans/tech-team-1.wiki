@@ -2,11 +2,6 @@
 
 -   [🏠 Home](https://github.com/samvekemans/tech-team-1/wiki/)
 
-## Concept
-
--   [💡 Ideeën & Concept](https://github.com/samvekemans/tech-team-1/wiki/concept)
--   [📐 Design & Styling](https://github.com/samvekemans/tech-team-1/wiki/design)
-
 ## MVC model
 
 -   [🪟 MVC model - Stefan](https://github.com/samvekemans/tech-team-1/wiki/watismvc)
