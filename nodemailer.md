@@ -116,6 +116,7 @@ Deze functie kijkt naar de token uit de url. Met de atob functie wordt van de en
 
 ## Bronnen
 
--   [NodeMailer](https://nodemailer.com/about/)
--
--
+-   [NodeMailer](https://www.npmjs.com/package/nodemailer)
+-   [NodeMailer wiki](https://nodemailer.com/about/)
+-   [video: NodeMailer](https://www.youtube.com/watch?v=CrdMFZIYoEY)
+-   [TransIP instellingen](https://www.transip.nl/knowledgebase/artikel/309-algemene-instellingen-voor-mijn-e-mailadres/)
