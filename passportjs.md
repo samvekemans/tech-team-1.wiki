@@ -160,5 +160,10 @@ Omdat de action een method heeft van delete overschrijft dit de method="POST".
 ## Bronnen
 
 -   [Passport.js](https://www.passportjs.org/)
--
--
+-   [Passport.js wiki](https://www.passportjs.org/tutorials/password/)
+-   [Passport.js guide](https://www.javacodegeeks.com/2021/09/local-authentication-using-passport-in-node-js.html)
+-   [Bcrypt](https://www.npmjs.com/package/bcrypt)
+-   [Passport-local](https://www.npmjs.com/package/passport-local)
+-   [Method-override](https://www.npmjs.com/package/method-override)
+-   [Express-flash](https://www.npmjs.com/package/express-flash)
+-   [Express-session](https://www.npmjs.com/package/express-session)
