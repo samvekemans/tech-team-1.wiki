@@ -1,5 +1,9 @@
+
+![image](https://user-images.githubusercontent.com/94470249/175785245-18ce72df-9ef1-46ab-b367-6d0a0c7edcca.png)
+
+
 # Mongoose
-Ik heb onderzoek gedaan op Mongoose om specifieke schemas te schrijven in combinatie met MongoDB. Met Mongoose kan je specifiekere data meegeven in MongoDB, wat efficiënter is dan MongoDB. 
+Mongoose is een Node.js gebaseerd ODM (Object Data Modeling) module. Het is een extentie dat samenwerkt met MongoDB om een specifiekere schema te schrijven binnen je database. Mongoose zorgt voor een snellere en efficienter workflow en maakt het makkelijk voor een developer om heel nauwkeurig te bepalen welke data er binnenkomt, daarnaast kan je relaties maken binnen je data en kan je volledig zelf bepalen welke data bij welke categorie hoort. Je kan ook bepalen wat voor data type het is en of bepalen wat voor eisen er zijn gesteld voor je data model en daarmee kan je heel overzichtelijk werken binnen MongoDB met Mongoose. 
 
 ## Hoe werkt Mongoose ?
 ```js
@@ -120,3 +124,5 @@ Mongoose biedt verschillende queries aan om data aan te passen van de MongoDB Da
 [https://mongoosejs.com/docs/queries.html](https://mongoosejs.com/docs/queries.html)
 
 [https://youtu.be/DZBGEVgL2eE](https://youtu.be/DZBGEVgL2eE)
+
+[https://www.mongodb.com/developer/languages/javascript/mongoose-versus-nodejs-driver/](https://www.mongodb.com/developer/languages/javascript/mongoose-versus-nodejs-driver/)
