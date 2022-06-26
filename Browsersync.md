@@ -6,6 +6,10 @@
 
 Browsersync is een module die ervoor zorgt dat je heel makkelijk je website kan testen op verschillende browsers en OS. Als je een server open heb staan op Firefox en Google Chrome, kan je op 1 browser een beweging maken en dat gaat live mee met de andere browser. Zo kan je verschillende apparaten/browsers koppelen aan elkaar en kan je ze allemaal live testen of alles werkt. De andere feature dat browsersync biedt is het live reload feature. Dit kan heel handig zijn tijdens het bouwen van je website. Als de veranderingen opgeslagen zijn hoef je niet meer handmatig de website te herladen maar zorgt Browsersync alles voor een snellere en betere workflow. 
 
+## Waarom heb ik gekozen voor Browsersync ?
+
+Sinds er bij Front-end geen topics waren om uit te kiezen leek het mij interessant om te kijken of er tools waren om de workflow te verbeteren. Sinds er al gebruik gemaakt wordt van Gulp, leek het mij ook handig om Browsersync te gebruiken sinds het ook Gulp ondersteunt. Tijdens het her-designen van de website kan dit heel veel tijd schelen en daar ben ik wel een voorstander voor.
+
 Browsersync kijkt dus naar alle aangewezen bestanden, mocht daar een verandering zijn gemaakt en opgeslagen worden. Word er meteen een signaal gestuurd naar de browser en veranderd het live mee.
 
 <img width="840" alt="Screenshot 2022-06-22 at 11 39 59 PM" src="https://user-images.githubusercontent.com/94470249/175143606-bb381e06-9562-4a50-930c-8120d9c104b8.png">
