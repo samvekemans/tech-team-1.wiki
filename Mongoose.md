@@ -5,7 +5,7 @@
 # Mongoose
 Mongoose is een Node.js gebaseerd ODM (Object Data Modeling) module. Het is een extentie dat samenwerkt met MongoDB om een specifiekere schema te schrijven binnen je database. Mongoose zorgt voor een snellere en efficienter workflow en maakt het makkelijk voor een developer om heel nauwkeurig te bepalen welke data er binnenkomt, daarnaast kan je relaties maken binnen je data en kan je volledig zelf bepalen welke data bij welke categorie hoort. Je kan ook bepalen wat voor data type het is en of bepalen wat voor eisen er zijn gesteld voor je data model en daarmee kan je heel overzichtelijk werken binnen MongoDB met Mongoose. 
 
-## Mongoose keuze
+## Waarom "Mongoose" voor Back-end ? 
 
 Na het bespreken met mijn team welke topics handig zou zijn voor onze project heb ik persoonlijk voor Mongoose gekozen. Dit leek mij wel interessant nadat ik heb gelezen wat Mongoose precies was. Het moduleren van een database en daarbij een duidelijkere overzicht te krijgen wat voor informatie er verwacht wordt en welke informatie wij nodig hebben om een "feature" te maken. In combinatie met de "like feature" was dit ook erg interessant om van te voren te bedenken welke data er nodig om voor een feature.
 
