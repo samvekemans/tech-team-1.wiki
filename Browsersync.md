@@ -8,7 +8,7 @@ Browsersync is een module die ervoor zorgt dat je heel makkelijk je website kan 
 
 Browsersync kijkt dus naar alle aangewezen bestanden, mocht daar een verandering zijn gemaakt en opgeslagen worden. Word er meteen een signaal gestuurd naar de browser en veranderd het live mee.
 
-## Waarom "Browsersync" voor Back-end ?
+## Waarom "Browsersync" voor Front-end ?
 
 Sinds er bij Front-end geen topics waren om uit te kiezen leek het mij interessant om te kijken of er tools waren om de workflow te verbeteren. Sinds er al gebruik gemaakt wordt van Gulp, leek het mij ook handig om Browsersync te gebruiken sinds het ook Gulp ondersteunt. Tijdens het her-designen van de website kan dit heel veel tijd schelen en daar ben ik wel een voorstander voor.
 
