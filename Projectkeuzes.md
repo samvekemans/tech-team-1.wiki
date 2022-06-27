@@ -8,6 +8,9 @@ Als team hebben we besloten om verder te werken aan de CareForYou applicatie van
 * Het toevoegen van een interactieve kaart met locatie. Om de gebruikers als 'ouderen' met 'zorgmedewerkers', en vice versa, nog beter te kunnen matchen kan er een kaart worden toegevoegd waarbij de gebruikers kunnen zien waar de persoon waarmee ze willen matchen zich bevindt.
 * Het toevoegen van een 'like' functie. De gebruikers kunnen elkaar 'liken' waarmee de gelikete gebruiker wordt opgeslagen om zo bijvoorbeeld een afspraak te kunnen maken.
 
+De Job Stories voor het project staan ook beschreven in de desbetreffende wiki pagina: 
+[Job Stories](https://github.com/samvekemans/tech-team-1/wiki/story)
+
 
 #### Target Audience
 De doelgroep van dit project staat beschreven op de volgende wiki pagina:
