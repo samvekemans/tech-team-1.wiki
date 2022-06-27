@@ -2,6 +2,10 @@
 
 De like feature moet een feature voorstellen waarbij je als zorgmedewerker of ouder een persoon kan liken afhankelijk van de gewenste karakteristieken. Hierbij kan de gebruiker mensen toevoegen, weghalen en of inkijken van gebruikers. 
 
+## Waarom een "Like" feature
+
+Nadat we met het team door de website zijn doorgelopen hadden we een aantal features bedacht zoals: Een lijst met likes, account instellingen aanpassen, filteren van een zoekresultaat of een gesprek voeren. We hebben gekozen voor een "Like" functie omdat het ons het meest toepasbaar leek. Dit maakte het project wat vollediger omdat er meer interactie was tijdens een demo. Ook vanuit een technische optiek, leek het ons ook een leuke uitdaging om deze feature te maken.
+
 ## Hoe hebben we dit aangepakt ? 
 
 Eerst was het belangrijk om te weten hoe de hele website en database in elkaar zat. Omdat het een omgeving was van een ander student, moest ik lezen hoe het systeem van te voren werkte. In versie 1: waren alle gebruikers in de database op de index pagina getoont in elke account type. Er zijn 2 account types: een "zorgmedewerker" of "ouderen". Afhankelijk welke account type je heb, krijg je tegenovergestelde type daarvan te zien. Voordat er enige verandering was gemaakt was er een "schema" gemaakt met Mongoose, waarbij een dataset naam niet overeen kwam met de gegeven dataset naam binnen de functie. 
@@ -118,6 +122,9 @@ Dit hele stuk zorgt ervoor dat er data naar MongoDB gepushed wordt, de data is z
 
 <img width="480" alt="Screenshot 2022-06-23 at 2 07 54 AM" src="https://user-images.githubusercontent.com/94470249/175180798-6de7984f-26d4-4f5a-8890-702c74fe77b7.png">
 
+Dit was de 1e iteratie van de logica voor het weergeven van een "Like" lijst. Het idee gaat als volgt: Eerst willen we ervoor zorgen dat de ingelogde gebruiker data kunnen ophalen, vanuit de ingelogde gebruiker een lijst ophalen met een array van de gelikete gebruikers van de ingelogde gebruiker. De opgehaalde array bevat ID's van de gelikete gebruikers, de ID's zijn unieke codes die elke gebruiker krijgt. Vanuit de ID's willen we "matchen" welke ID bij welke gebruiker past en van het resultaat een nieuwe array maken. En als laatst, met de nieuwe array alle gelikete gebruikers weergeven. 
+
+Nadat ik feedback heb gevraagd aan Stefan, zei hij dat het "matching" stukje niet perse nodig was. Het kon op een ander manier opgelost worden. Stefan raadde aan om simpel de gebruikers op te halen met dezelfde ID die in de database is. Dus is matching niet meer nodig. 
 
 ```js
 const User = require("../models/user");
@@ -181,4 +188,12 @@ const userLikes = async (req, res) => {
 }
 module.exports = userLikes
 ```
+
+De functie werkt dus nu als volgt: We halen eerst aantal data op vanuit de database. Met ```activeAcc``` halen we de ID op van de ingelogde gebruiker. Met ```likes``` halen we met ```activeAcc``` de likes op (de likes van de ingelogde gebruiker). We gebruiken ```gebruiker``` als een extra lege spot zodat er later data erin gepushed kan worden. Met de opgehaalde data beginnen we eerst met een ```forEach``` loop voor elke ```likes``` (Een array met likes van de ingelogde gebruiker). Deze data verplaatsen we naar "like" en pushen we naar ```gebruikers``` en geven we de naam en data ```likedUsers(like)``` mee. 
+
+Als volgt is er een functie tussen geschreven met de naam ```likedUsers``` die ook de data mee heeft gekregen door ``` gebruikers.push(likedUsers(like))```. De functie zoekt nu naar dezelfde gelikete ID's van de array en de database en ```return``` de waarde terug naar ```likedUsers```.
+
+Met een ```promise``` zorgen we ervoor dat eerst alle taken afgerond zijn met de juiste data, die wordt vervolgens in ```users``` gezet en daarna wordt de pagina gerendered. 
+
+
  
