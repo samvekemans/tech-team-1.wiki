@@ -4,6 +4,7 @@
 
 ## Concept
 
+-   
 -   [💡 Ideeën & Concept](https://github.com/samvekemans/tech-team-1/wiki/concept)
 -   [📐 Design & Styling](https://github.com/samvekemans/tech-team-1/wiki/design)
 -   [👥 Target Audience](https://github.com/samvekemans/tech-team-1/wiki/audience)
