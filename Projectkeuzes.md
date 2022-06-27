@@ -11,18 +11,19 @@ Als team hebben we besloten om verder te werken aan de CareForYou applicatie van
 
 #### Target Audience
 De doelgroep van dit project staat beschreven op de volgende wiki pagina:
-Target Audience.
+[Target Audience](https://github.com/samvekemans/tech-team-1/wiki/audience)
 
 #### Look & Feel applicatie
-De look & feel van de applicatie is onderzocht en beschreven op de volgend wiki pagina:
-Look & Feel.
+De look & feel van de applicatie is onderzocht als design & styling en is beschreven op de volgend wiki pagina:
+[Design & Styling](https://github.com/samvekemans/tech-team-1/wiki/design)
 
 ### Minimum Viable Product
 
-Bij het bedenken wat we willen doen in dit project hebben we als team gebrainstormd over functies en toevoegingen waarbij we een projectboard hebben aangemaakt in de GitHub pagina. Dit projectboard is te zien in onderstaande afbeeldingen en ook te zien via de volgende link: Projectboard.
+Bij het bedenken wat we willen doen in dit project hebben we als team gebrainstormd over functies en toevoegingen waarbij we een projectboard hebben aangemaakt in de GitHub pagina. Dit projectboard is te zien in onderstaande afbeeldingen en ook te zien via de volgende link: 
+[Projectboard](https://github.com/samvekemans/tech-team-1/projects/1)
 
 Bij het vaststellen van de features hebben we deze opgedeeld in must-haves, could-haves, en nice-to-haves. Hierbij hebben we geen taken verdeeld, we bespreken met elkaar wie waar aan gaat werken.
-
+![projectboard-techteam1](https://user-images.githubusercontent.com/94388546/175923426-fba07d07-ec1c-4014-b549-85aa0c8fbead.jpg)
 
 
 ### Git strategy
