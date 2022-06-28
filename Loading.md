@@ -11,6 +11,20 @@ Lazy loadig kun je toepassen op drie manieren.
 
 Ik heb gekozen voor de eerste manier, omdat de andere twee niet werken op alle browsers en je hiervoor een fallback moet maken, door de eerste manier weer te gebruiken. Dit is dus extra code wat de pc moet doornemen wat de prestatie van de site juist weer verminderd.
 
+
+Hieronder zie je de code die ik heb geschreven in Javascript om de lazy loading te laten werken. Hierin laat ik het programma via de functie lazyLoad() controleren of de afbeeldingen op het scherm van de gebruikers staan of niet. Dit doe ik met de image's top offset en de hoogte van je scherm. De image top offset is het hoogste punt van waar je element staat. 
+
+Alle afbeeldingen die dus binnen je viewport vallen, worden dan ingeladen. Dit gebeurt door de data-src image naar src te veranderen wat hierdoor de image inlaad en de class wordt weggehaald, zodat de pc niet nogmaals de code gaat lezen of het wel op het scherm staat. 
+Als de gebruiker zich beweegt over de site moeten er nieuwe afbeeldingen worden geladen. Ik controleer de beweging van de gebruiker door de events scroll, resize en orientationChange. 
+
+Wel is het handig om afbeeldingen die gelijk in de viewport te komen staan, niet data-src te benoemen, maar al gelijk src. Zo voorkom je dat de browser niet onnodig javascript moet lezen voor afbeeldingen die gebruiker wel direct wilt zien. Dit heb ik dan ook toegepast, door de eerste img op de pagina niet data-src te noemen.
+
+### HTML
+```html
+<img class="lazy" data-src="/images/behulpzaam.png" alt="Behulpzaam">
+```
+
+### Javascript:
 ```js
 document.addEventListener('DOMContentLoaded', () => {
   const images = document.querySelectorAll('img.lazy');
@@ -46,3 +60,4 @@ document.addEventListener('DOMContentLoaded', () => {
 Bronnen:
 - https://imagekit.io/blog/lazy-loading-images-complete-guide/#:~:text=Lazy%20Loading%20Images%20is%20a,of%20loading%20them%20up%20front.
 - https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading
+- https://css-tricks.com/the-complete-guide-to-lazy-loading-images/
