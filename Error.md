@@ -108,7 +108,7 @@ async function someFunction() {
 }
 ```
 
-Na te hebben besproken met mijn groepje waar het belangrijk was om error handeling te hebbenkwamen we uit op twee punten. De eerste was bij de gebruikers details pagina. Hier als je het ID van de gebruiker veranderd naar een ID dat niet bestaat crashed de hele server.
+Na te hebben besproken met mijn groepje waar het belangrijk was om error handeling te hebben kwamen we uit op bij de gebruikers details pagina. Hier als je het ID van de gebruiker veranderd naar een ID dat niet bestaat crashed de hele server.
 Dit heb ik veranderd met een try catch statement. Zie hieronder. Hierin heb ik in de try de gegevens die de browser moet ophalen gezet en in de catch dat  wanneer er een error is je weer naar de gebruikers pagina wordt geleid.
 
 
@@ -137,6 +137,7 @@ const detail = async (req, res) => {
 
 module.exports = detail;
 ```
+
 
 ## Bronnen
 - https://www.youtube.com/watch?v=c2b2yUNWFzI&t=475s
