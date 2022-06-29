@@ -61,6 +61,7 @@ Vervolgens om de error te verwerken kun je verschillende manieren gebruiken.
 1. Try/catch statement
 Bij een try catch statement schrijf je je code in de try and in de catch verwerk je de error. 
 
+
 Een try catch statement ziet er zo uit:
 ```js
 try {
@@ -70,6 +71,7 @@ try {
 
 2. uncaughtException
 Deze manier van errors verwerken is voor bij errors waar het niet duidelijk is waar ze van vandaan komen. 
+
 
 Een uncaughtException ziet er zo uit: 
 
@@ -83,6 +85,7 @@ process.on('uncaughtException', err => {
 3. promises
 Bij promises kun je je code meerdere dingen laten doen en pas aan het einde de error afhandelen. 
 
+
 Promises zien er zo uit:
 ```js
 doSomething1()
@@ -94,6 +97,7 @@ doSomething1()
 4. async/await
 Dit gebruik je ipv Try/catch statements en ziet er ongeveer zo uit:
 
+
 ```js
 async function someFunction() {
   try {
@@ -104,6 +108,35 @@ async function someFunction() {
 }
 ```
 
+Na te hebben besproken met mijn groepje waar het belangrijk was om error handeling te hebbenkwamen we uit op twee punten. De eerste was bij de gebruikers details pagina. Hier als je het ID van de gebruiker veranderd naar een ID dat niet bestaat crashed de hele server.
+Dit heb ik veranderd met een try catch statement. Zie hieronder. Hierin heb ik in de try de gegevens die de browser moet ophalen gezet en in de catch dat  wanneer er een error is je weer naar de gebruikers pagina wordt geleid.
+
+
+```js
+const User = require('../models/user');
+
+const detail = async (req, res) => {
+  try {
+    const activeAcc = await User.findById(req.user).exec();
+    const careTradesTitle = 'Mijn eigenschappen:';
+    const oldTradesTitle = 'Wat de ouderen verwacht van jou:';
+    const user = await User.findById(req.params.userId).exec();
+    const title = user.name;
+
+    res.render('pages/user-detail', {
+      activeAcc,
+      user,
+      oldTradesTitle,
+      careTradesTitle,
+      title,
+    });
+  } catch (error) {
+    res.redirect('/');
+  }
+};
+
+module.exports = detail;
+```
 
 ## Bronnen
 - https://www.youtube.com/watch?v=c2b2yUNWFzI&t=475s
