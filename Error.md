@@ -50,8 +50,65 @@ calandar.freebusy.query({
 ```
 
 ## Error handeling
+Error handeling via Node gaat via exceptions. Exceptions worden gemaakt via een "Throw" trefwoord. Dit ziet er zo uit:
+
+``` Javascript
+throw new Error('This is an error message');
+```
+
+Vervolgens om de error te verwerken kun je verschillende manieren gebruiken.
+
+1. Try/catch statement
+Bij een try catch statement schrijf je je code in de try and in de catch verwerk je de error. 
+
+Een try catch statement ziet er zo uit:
+```js
+try {
+  // lines of code
+} catch (e) {}
+```
+
+2. uncaughtException
+Deze manier van errors verwerken is voor bij errors waar het niet duidelijk is waar ze van vandaan komen. 
+
+Een uncaughtException ziet er zo uit: 
+
+```js
+process.on('uncaughtException', err => {
+  console.error('There was an uncaught error', err);
+  process.exit(1); // mandatory (as per the Node.js docs)
+});
+```
+
+3. promises
+Bij promises kun je je code meerdere dingen laten doen en pas aan het einde de error afhandelen. 
+
+Promises zien er zo uit:
+```js
+doSomething1()
+  .then(doSomething2)
+  .then(doSomething3)
+  .catch(err => console.error(err));
+```
+
+4. async/await
+Dit gebruik je ipv Try/catch statements en ziet er ongeveer zo uit:
+
+```js
+async function someFunction() {
+  try {
+    await someOtherFunction();
+  } catch (err) {
+    console.error(err.message);
+  }
+}
+```
+
 
 ## Bronnen
 - https://www.youtube.com/watch?v=c2b2yUNWFzI&t=475s
 - https://www.youtube.com/watch?v=tNo9IoZMelI&t=256s
 - https://www.youtube.com/watch?v=zrLf4KMs71E&t=1950s
+- https://nodejs.dev/learn/error-handling-in-nodejs
+- https://www.youtube.com/watch?v=bVpCUyQTTJQ
+- https://javascript.info/async-await#:~:text=The%20await%20keyword%20before%20a,Otherwise%2C%20it%20returns%20the%20result.
